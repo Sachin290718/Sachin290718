@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Sachin Patil</h1>
 <h3 align="center">Data Analyst</h3>
 
-- 🌱 I’m currently learning **Python, Automation & Databricks**
+- 🌱 I’m currently learning **Machine Learning, AWS**
 
 - 📫 How to reach me **s.n.patil290718@gmail.com**
 
